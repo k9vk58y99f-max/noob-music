@@ -1,6 +1,6 @@
 // NooB MusiC – Offline-Speicher und automatische Updates.
 // Bei Internet wird immer die neueste Version geladen, ohne Internet die gespeicherte.
-const CACHE = 'noob-music-v1';
+const CACHE = 'noob-music-v2';
 const FILES = ['./', 'index.html', 'worker.js', 'lame.min.js', 'manifest.json',
   'apple-touch-icon.png', 'icon-96.png', 'icon-192.png', 'icon-512.png'];
 
